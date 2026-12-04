@@ -59,7 +59,7 @@
 * 💻 **Enterprise System Modernization:** Architecting and migrating legacy enterprise platforms (MES, ERP, WMS, eRMA) into Clean Architecture Go backends and modern Next.js / Vue / GraphQL frontends.
 * 🤖 **Multi-Agent & Local-First AI:** Building orchestrated AI agent workflows (`agent-team`), MCP servers, and local knowledge graphs combining Obsidian, SQLite, and vector search.
 * 🎯 **Engineering Philosophy:** Focused on type-safe API contracts, high-throughput data pipelines, clean layered boundaries, and reliable production infrastructure.
-* 🌏 **Languages:** Traditional Chinese (Native) · English (Professional) · Japanese (Studying toward JLPT N1)
+* 🌏 **Languages:** Traditional Chinese (Native) · English (Professional) · Japanese (N2 Studying toward JLPT N1)
 
 ---
 
