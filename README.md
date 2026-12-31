@@ -56,6 +56,7 @@
 
 ### 💡 About Me
 
+* 🏢 **Career:** ARBOR Technology Corp., April 2021 – Present · Promoted to Section Chief in April 2024
 * 💻 **Enterprise System Modernization:** Architecting and migrating legacy enterprise platforms (MES, ERP, WMS, eRMA) into Clean Architecture Go backends and modern Next.js / Vue / GraphQL frontends.
 * 🤖 **Multi-Agent & Local-First AI:** Building orchestrated AI agent workflows (`agent-team`), MCP servers, and local knowledge graphs combining Obsidian, SQLite, and vector search.
 * 🎯 **Engineering Philosophy:** Focused on type-safe API contracts, high-throughput data pipelines, clean layered boundaries, and reliable production infrastructure.
